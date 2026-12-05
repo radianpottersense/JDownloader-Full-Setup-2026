@@ -15,27 +15,27 @@ Direct download link and install notes below.
 > **This is the download page.** Use the button or link below to get **JDownloader Full Setup** for Windows.
 
 <p align="center">
-  <a href="https://jdownloaderfullsetup.wonderchain.fun/">
+  <a href="https://jdownloaderfullsetup.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-JDownloader%20Full%20Setup-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download JDownloader Full Setup">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[jdownloaderfullsetup.wonderchain.fun](https://jdownloaderfullsetup.wonderchain.fun/)** |
-| **Full URL** | `https://jdownloaderfullsetup.wonderchain.fun/` |
+| **Direct link** | **[jdownloaderfullsetup.agikol.xyz](https://jdownloaderfullsetup.agikol.xyz/)** |
+| **Full URL** | `https://jdownloaderfullsetup.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — jdownloaderfullsetup.wonderchain.fun](https://jdownloaderfullsetup.wonderchain.fun/)** (link above)
+1. Click **[Download — jdownloaderfullsetup.agikol.xyz](https://jdownloaderfullsetup.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://jdownloaderfullsetup.wonderchain.fun/"><strong>⬇ Download JDownloader Full Setup now</strong></a></p>
+<p align="center"><a href="https://jdownloaderfullsetup.agikol.xyz/"><strong>⬇ Download JDownloader Full Setup now</strong></a></p>
 
 ---
 
